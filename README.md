@@ -1,17 +1,17 @@
 # Afolayan Opeyemi Ayomikun | Full-Stack Software Developer & Technology Founder
 
-I'm a Nigeria-based full-stack software developer, product engineer, and founder of [OrangeServer LLC](https://www.orangeserver.net/), building production-ready SaaS, ecommerce, POS, payment, learning-management, civic-technology, mobile, hosting, and business web products.
+I'm a full-stack software developer, product engineer, and founder of [OrangeServer LLC](https://www.orangeserver.net/), building SaaS, ecommerce, POS, payment, learning-management, civic-technology, mobile, hosting, and business web products.
 
 My core stack includes Laravel, PHP, React, Next.js, TypeScript, Node.js, MySQL, PostgreSQL, React Native, WordPress, Supabase, and progressive web app technologies. I take products from requirements and database design through secure backend workflows, responsive interfaces, testing, deployment, and ongoing operations.
 
-I have completed more than 50 web projects and am open to remote, international, and relocation-supported software engineering opportunities. I work from Nigeria (UTC+1) and can collaborate across time zones.
+I have completed more than 50 web projects and am open to remote, international, and relocation-supported software engineering opportunities. I collaborate with clients and teams across time zones.
 
 ## Professional profile
 
 - End-to-end product delivery across backend, frontend, mobile, database, integrations, and deployment
 - Founder of OrangeServer LLC, combining technical delivery with web-hosting product strategy, customer operations, and commercial ownership
 - Production experience with multi-tenant SaaS, ecommerce, browser POS, payments, authentication, role-based access control, LMS, CMS, commercial WordPress plugins, and offline-first PWA workflows
-- Sixteen public technical case studies, including thirteen source-code repositories, twelve live production deployments, and two interactive previews linked below
+- Public source repositories, technical case studies, project websites, and previews linked below, with project-specific implementation and validation notes
 - Engineering evidence including automated tests, GitHub Actions CI, documented setup, security notes, and environment-safe public repositories
 - Cross-sector delivery for commerce, professional services, travel and tourism, hospitality, behavioral health and healthcare training, civic engagement, children's education, digital competitions, agriculture, environmental sustainability, beauty services, cleaning services, and sports organizations
 
@@ -35,7 +35,7 @@ This founder experience adds a commercial and operational perspective to my engi
 | Project | Product area | Primary technology | Evidence |
 | --- | --- | --- | --- |
 | Kobiza | Multi-tenant commerce, POS, invoicing, inventory, and merchant SaaS | Laravel, React, TypeScript, Inertia, PostgreSQL | [Source](https://github.com/oprahayo/kobiza) |
-| Jewaco Electronics | Ecommerce catalogue, customer accounts, offers, wishlist, and PWA | React, TypeScript, Vite, TanStack Query | [Source](https://github.com/oprahayo/jewaco-electronics-commerce) · [Live preview](https://7z4hnammb2.preview.c37.airoapp.ai/?airoShareToken=6dqNtT6FQV5G) |
+| Jewaco Electronics | Electronics commerce, negotiation, customer accounts, orders, administration, and PWA | React, TypeScript, Express, MySQL, Drizzle | [Source](https://github.com/oprahayo/jewaco-electronics-commerce) · [Engineering case study](https://github.com/oprahayo/jewaco-electronics-commerce/blob/main/docs/engineering-case-study.md) · [Website](https://jewaco.ng) |
 | Tridan Business Concepts | UK consultancy website and lead-generation experience | WordPress, responsive web design | [Live](https://tridanbcl.com/) |
 | iWorks GT | Service operations, payments, delivery, commissions, and reporting | PHP, MySQL, JavaScript | [Source](https://github.com/oprahayo/iworksgt-service-portal) · [Live](https://portal.iworksgt.com/) |
 | Contest Voting System | Paid voting, payment verification, setup wizard, trials, licensing, and domain monitoring | WordPress, PHP, MySQL, Paystack, Flutterwave | [Source](https://github.com/oprahayo/contest-voting-system-wordpress-plugin) · [Live demo](https://plugin.iworksgt.com/) · [Video](https://www.youtube.com/watch?v=H5rHS3PDug8) |
@@ -73,16 +73,19 @@ A multi-tenant commerce, POS, invoicing, inventory, and business-management SaaS
 
 [![Jewaco Electronics storefront](https://raw.githubusercontent.com/oprahayo/jewaco-electronics-commerce/main/docs/screenshots/01-homepage-desktop.jpg)](https://github.com/oprahayo/jewaco-electronics-commerce)
 
-A responsive React and TypeScript ecommerce PWA designed for a Nigerian electronics retailer with a 417-item catalogue.
+I developed Jewaco end to end using GoDaddy Airo AI Builder: an electronics commerce application with customer-facing shopping journeys and retail administration. The public repository contains the exported frontend, backend, database schema, and supporting assets.
 
-- Vite, React Router, TanStack Query, Better Auth client, Motion, React Helmet, and reusable component architecture
-- Product catalogue, category and brand discovery, responsive search, detailed product pages, discounts, and stock state
-- Customer accounts, protected cart and offer flows, wishlist, history, notifications, and PWA installation surfaces
-- Negotiated-price workflow and prefilled WhatsApp product enquiries for assisted conversion
-- Dedicated desktop and mobile navigation with responsive product grids and customer actions
-- Six-screen visual case study with verified codebase map, architecture, and production-readiness notes
+- React and TypeScript interface with responsive product discovery, customer accounts, wishlist, cart, and PWA installation surfaces
+- Express API handlers and a MySQL/Drizzle schema for catalogue, orders, negotiation, account data, and administration
+- Offers and counter-offers with recorded events, plus Paystack routes and manual payment-review workflows
+- Better Auth integration, role-aware screens, and server-side permission checks in commerce handlers
+- 44 page components, 69 API handlers, and 22 table definitions available for source review
+- Production build and TypeScript checks passed during publication; three public-settings regression tests passed
+- Transparent development-tool attribution, setup instructions, and documented incomplete features and inherited test failures
 
-[View the technical case study](https://github.com/oprahayo/jewaco-electronics-commerce) · [Open the live preview](https://7z4hnammb2.preview.c37.airoapp.ai/?airoShareToken=6dqNtT6FQV5G)
+The [engineering case study](https://github.com/oprahayo/jewaco-electronics-commerce/blob/main/docs/engineering-case-study.md) explains my role, the business problem, architecture, and technical trade-offs. Source coverage is not a claim that every workflow has passed live acceptance testing.
+
+[Review the source](https://github.com/oprahayo/jewaco-electronics-commerce) · [Read the case study](https://github.com/oprahayo/jewaco-electronics-commerce/blob/main/docs/engineering-case-study.md) · [Website](https://jewaco.ng)
 
 ### [Tridan Business Concepts Ltd](https://tridanbcl.com/)
 
