@@ -39,6 +39,7 @@ This founder experience adds a commercial and operational perspective to my engi
 | Tridan Business Concepts | UK consultancy website and lead-generation experience | WordPress, responsive web design | [Live](https://tridanbcl.com/) |
 | iWorks GT | Service operations, payments, delivery, commissions, and reporting | PHP, MySQL, JavaScript | [Source](https://github.com/oprahayo/iworksgt-service-portal) · [Live](https://portal.iworksgt.com/) |
 | Contest Voting System | Paid voting, payment verification, setup wizard, trials, licensing, and domain monitoring | WordPress, PHP, MySQL, Paystack, Flutterwave | [Source](https://github.com/oprahayo/contest-voting-system-wordpress-plugin) · [Live demo](https://plugin.iworksgt.com/) · [Video](https://www.youtube.com/watch?v=H5rHS3PDug8) |
+| Miss Pacific Nigeria / Miss Ekiti | Standalone pageant CMS, contestant directory, voting and standings, media and historical archive | PHP, MySQL, JavaScript | [Engineering case study](projects/miss-pacific-nigeria-miss-ekiti.md) · [Public website](https://miss-pacific.com/) |
 | Triply Travels | Travel services, customer requests, agent operations, messaging, content, and administration | PHP, SQLite, JavaScript | [Source](https://github.com/oprahayo/triply-travels-platform) · [Live](https://triplytravels.com/) |
 | Nevada Helmos | Hospitality, accommodation discovery, property presentation, and booking pathways | WordPress, responsive web design | [Case study](https://github.com/oprahayo/nevada-helmos-wordpress-case-study) · [Live](https://nevadahelmos.com/) |
 | Eki Suggest / EkiSignal | Civic reporting, issue tracking, moderation, and public-sector routing | Next.js, React, TypeScript, Supabase, PWA | [Source](https://github.com/oprahayo/eki-suggest) |
@@ -115,6 +116,12 @@ A full-stack service operations platform for customers, agents, finance teams, a
 - PHP smoke tests and continuous integration with GitHub Actions
 
 [View the source code](https://github.com/oprahayo/iworksgt-service-portal) · [View the live product](https://portal.iworksgt.com/)
+
+### [Miss Pacific Nigeria / Miss Ekiti](projects/miss-pacific-nigeria-miss-ekiti.md)
+
+I built and deployed a standalone PHP pageant website and organizer CMS. The project includes a contestant directory, Hall of Queens archive, organizer content tools, and a scoreboard that refreshes as test standings change. The public website and live paid voting have separate launch controls.
+
+[Read the engineering case study](projects/miss-pacific-nigeria-miss-ekiti.md) · [View the public website](https://miss-pacific.com/)
 
 ### [Contest Voting System WordPress Plugin](https://github.com/oprahayo/contest-voting-system-wordpress-plugin)
 
