@@ -1,34 +1,31 @@
-# Afolayan Opeyemi Ayomikun | Full-Stack Software Developer & Technology Founder
+# Afolayan Opeyemi Ayomikun
+**Full-stack developer | PHP, Laravel, WordPress, JavaScript | Payments & business platforms**
 
-I'm a full-stack software developer, product engineer, and founder of [OrangeServer LLC](https://www.orangeserver.net/), building SaaS, ecommerce, POS, payment, learning-management, civic-technology, mobile, hosting, and business web products.
+Based in Barcelona, Spain. I build and maintain web applications from requirements and database design through implementation, deployment, testing and ongoing support. Since 2016, I have led commercial software delivery at **[iWorks Global](https://iworksgt.com/)** and managed web hosting and technical operations through [OrangeServer](https://www.orangeserver.net/).
 
-My core stack includes Laravel, PHP, React, Next.js, TypeScript, Node.js, MySQL, PostgreSQL, React Native, WordPress, Supabase, and progressive web app technologies. I take products from requirements and database design through secure backend workflows, responsive interfaces, testing, deployment, and ongoing operations.
+[LinkedIn](https://www.linkedin.com/in/oprahayo/) · [Engineering case studies](https://iworksgt.com/case-studies) · [Email](mailto:oprah@iworksgt.com)
 
-I have completed more than 50 web projects and am open to remote, international, and relocation-supported software engineering opportunities. I collaborate with clients and teams across time zones.
+## Selected engineering work
 
-## Professional profile
+| Project | Engineering evidence | Explore |
+| --- | --- | --- |
+| **iWorks Global Service Portal** | PHP/MySQL business management, invoicing, payments, customer and staff workflows, role-based access, PHP smoke tests and GitHub Actions. | [Source](https://github.com/oprahayo/iworksgt-service-portal) · [Product](https://portal.iworksgt.com/) |
+| **Jewaco Electronics** | React/TypeScript, Express and MySQL/Drizzle commerce platform with negotiating offers, orders, customer accounts and administration. The source documents build/type-check results, regression checks and inherited test limitations. | [Source](https://github.com/oprahayo/jewaco-electronics-commerce) · [Engineering case study](https://github.com/oprahayo/jewaco-electronics-commerce/blob/main/docs/engineering-case-study.md) · [Live site](https://jewaco.ng/) |
+| **Miss Pacific Nigeria / Miss Ekiti** | Standalone PHP/MySQL paid-voting platform: Paystack verification, idempotent credits, TEST/LIVE isolation, scheduled launch, polling, organizer controls and transaction reconciliation. 2,400 isolated synthetic order fixtures checked; not a production load test. | [Technical case study](projects/miss-pacific-nigeria-miss-ekiti.md) · [Live results](https://miss-pacific.com/results) |
+| **Kobiza** | Laravel, React, TypeScript and PostgreSQL multi-tenant commerce and POS. Repository documents tenant isolation, tests and CI; no hosted demo claimed. | [Source and setup](https://github.com/oprahayo/kobiza) |
+| **Contest Voting System for WordPress** | PHP plugin with custom tables, REST/AJAX, Paystack/Flutterwave verification, license limits, trial and setup flows. | [Source](https://github.com/oprahayo/contest-voting-system-wordpress-plugin) · [Product demo](https://plugin.iworksgt.com/) |
 
-- End-to-end product delivery across backend, frontend, mobile, database, integrations, and deployment
-- Founder of OrangeServer LLC, combining technical delivery with web-hosting product strategy, customer operations, and commercial ownership
-- Production experience with multi-tenant SaaS, ecommerce, browser POS, payments, authentication, role-based access control, LMS, CMS, commercial WordPress plugins, and offline-first PWA workflows
-- Public source repositories, technical case studies, project websites, and previews linked below, with project-specific implementation and validation notes
-- Engineering evidence including automated tests, GitHub Actions CI, documented setup, security notes, and environment-safe public repositories
-- Cross-sector delivery for commerce, professional services, travel and tourism, hospitality, behavioral health and healthcare training, civic engagement, children's education, digital competitions, agriculture, environmental sustainability, beauty services, cleaning services, and sports organizations
+## How I work
 
-## Founder experience — [OrangeServer LLC](https://www.orangeserver.net/)
+- **Backend:** PHP, Laravel, SQL, REST integrations, authentication and webhooks.
+- **Frontend:** JavaScript, responsive CSS, WordPress/WooCommerce; React and TypeScript in selected product projects.
+- **Delivery:** Git, GitHub Actions, Linux hosting, cPanel, DNS, SSL, migrations, incident diagnosis and release verification.
+- **AI-assisted engineering:** I specify requirements, guide coding tools, review changes, test failure cases and verify releases. I document limitations as well as successful checks and remain accountable for the code delivered.
 
-I founded OrangeServer LLC as a commercial web-hosting and digital-services business serving customers who need domains, websites, email, security, and online-growth tools in one place.
+I am interested in full-stack, PHP/Laravel, WordPress and technical platform roles with an English-speaking team. Open to eligible remote arrangements and international relocation subject to the appropriate work authorization.
 
-- Domain registration, bulk registration, transfers, forwarding, locking, DNS control, and renewal services
-- cPanel, WordPress, business, and VPS hosting product options
-- Microsoft 365, Zoho, email marketing, and business-email services
-- SSL certificates, managed SSL, website security, monitoring, and backup products
-- WordPress implementation, web design, website-builder, and SEO services
-- Customer account, purchasing, support, live-chat, and WhatsApp service pathways
-
-This founder experience adds a commercial and operational perspective to my engineering work: I understand how technical products are packaged, sold, supported, secured, and maintained for real customers.
-
-[Visit OrangeServer](https://www.orangeserver.net/)
+<details>
+<summary>Explore all projects and detailed evidence</summary>
 
 ## Portfolio at a glance
 
@@ -347,3 +344,6 @@ A production WordPress website that turns sustainability expertise, environmenta
 I'm open to full-stack software developer, product engineer, PHP/Laravel backend developer, React/Next.js developer, and mobile application roles. I welcome remote, international, and relocation-supported opportunities where I can contribute to a strong engineering team and ship useful digital products.
 
 For hiring, technical collaboration, or project enquiries, contact me through [GitHub](https://github.com/oprahayo).
+
+
+</details>
