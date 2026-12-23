@@ -69,7 +69,22 @@ See the [public homepage and Hall of Queens carousel](https://miss-pacific.com/)
 | Contact form | Invalid request protection and incomplete submission handling were checked; an isolated storage test and signed-in inbox check passed. Production email delivery was not verified. |
 | Deployment | PHP preflight checks passed for the final navigation release, with targeted changes and backups kept separate from payment data. |
 
-The **paid-voting feature and Paystack integration are part of the project**. That is different from saying the public contest is accepting payments today. At the portfolio check, public voting was closed. This case study does not report a live transaction count, payment volume or settlement result.
+### December 2026 production launch
+
+After the initial release, I led a focused engineering and reliability sprint for the live competition:
+
+- Competition-scoped TEST and LIVE environments retain separate order and vote records; switching modes resumes the corresponding existing data. The organizer can pause and resume new voting.
+- Server-side schedule enforcement prevents new checkout orders before the opening time. The public countdown automatically refreshes once at opening; the server remains the source of truth.
+- Each order is tied to its payment mode. Payment verification checks the gateway reference, amount, currency and status before crediting votes. The credit path is idempotent, so repeated callbacks cannot count the same purchase twice.
+- Pending orders are reconciled on a scheduled basis; the administrator can review gateway outcomes, verify an exact reference, and inspect vote-credit discrepancies.
+- Composite database indexes and server-side keyset pagination support bounded batches in the transaction view. CSV exports are scoped to the selected contest and mode.
+- The mobile voting dialog is centered, compact and dismissible by tapping outside; inputs use a readable size to avoid unintended focus zoom on iOS.
+
+**Validation:** 2,400 isolated synthetic order fixtures exercised the indexed data and pagination paths. Separate gateway classification and schedule-boundary checks were performed. These fixtures are not a concurrent production load test or a claim about maximum capacity. Test-mode checkout and vote credit were verified without real payment.
+
+**Launch observation (23 December 2026):** the public countdown ended, voting buttons became available and the results page displayed LIVE standings with nonzero recorded votes. An independent post-launch reconciliation of the private payment ledger was not available at the time of this check, so the public observation is not a claim about settlement or revenue.
+
+[Public production website](https://miss-pacific.com/) · [Live results](https://miss-pacific.com/results) · [iWorks project showcase](https://iworksgt.com/case-studies/miss-pacific-nigeria-miss-ekiti)
 
 ## The main trade-off
 
